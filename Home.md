@@ -1,0 +1,3 @@
+# Welcome to wiki of HHZ Hackathon Project "Fridge Retrofitting"!
+
+Innerhalb unseres Studiums "Services Computing" am HHZ in Böblingen haben wir zwei Tage an einem Hackathon gearbeitet. Der Hackathon wurde innerhalb der Vorlesung des Wahlfachs "Internet of Things" druchgeführt. Die Aufgabenstellung war ...
