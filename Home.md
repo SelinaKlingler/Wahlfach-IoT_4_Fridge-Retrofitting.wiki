@@ -1,3 +1,3 @@
-# Welcome to wiki of HHZ Hackathon Project "Fridge Retrofitting"!
+# Welcome to Wiki of HHZ Hackathon Project "Fridge Retrofitting"!
 
-Innerhalb unseres Studiums "Services Computing" am HHZ in Böblingen haben wir zwei Tage an einem Hackathon gearbeitet. Der Hackathon wurde innerhalb der Vorlesung des Wahlfachs "Internet of Things" druchgeführt. Die Aufgabenstellung ist: Wie gut kann eine in einem Kühlschrank angebrachte Smartphone-Kamera die Artikel identifizieren und erfassen. Welche Orte lohnen sich und welche Situationen sind kritisch? Und wie sinvoll ist dieser Ansatz?
+Innerhalb unseres Studiums "Services Computing" am HHZ in Böblingen haben wir zwei Tage an einem Hackathon gearbeitet. Der Hackathon wurde innerhalb der Vorlesung des Wahlfachs "Internet of Things" druchgeführt, ganz im Sinne von "Build what you use and use what you build". Die Aufgabenstellung ist: Wie gut kann eine in einem Kühlschrank angebrachte Smartphone-Kamera die Artikel identifizieren und erfassen. Welche Orte lohnen sich und welche Situationen sind kritisch? Und wie sinvoll ist dieser Ansatz?
