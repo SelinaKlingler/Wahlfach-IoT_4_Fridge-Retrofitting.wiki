@@ -6,3 +6,4 @@ Die Aufgabe war es herauszufinden, ob eine eigene, smarte Aufrüstung möglich i
 
 Dieser zweitägige Hackathon wurde in einer Living Lab durchgeführt. Das bedeutet in einem benutzerzentrischen Experimentierfeld, in welchem Innovation und Forschung verbunden werden. Die Idee wurde evaluiert und wir als Team "Fridge Retrofitting" haben dabei aktiv den Living Lab Prozess angewendet.
 
+![](https://assets.bosch.com/media/global/products_and_solutions/connected_products_and_services/smart_home/bosch-fridge-home-connect_res_800x450.jpg, https://assets.bosch.com/media/global/products_and_solutions/connected_products_and_services/smart_home/bosch-fridge-home-connect_res_1600x900.jpg 2x)
