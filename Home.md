@@ -1,4 +1,4 @@
-# Welcome to Wiki of HHZ Hackathon Project "Fridge Retrofitting"!
+# Willkommen auf dem Wiki unseres Hackathon Projekts "Fridge Retrofitting"!
 
 Innerhalb unseres Studiums "Services Computing" am HHZ in Böblingen haben wir zwei Tage an einem Hackathon gearbeitet. Der Hackathon wurde innerhalb der Vorlesung des Wahlfachs "Internet of Things" durchgeführt, ganz im Sinne von "Build what you use and use what you build". 
 In einem Zeitalter, in welchem Dinge zu smarten Dingen werden, tendiert die Entwicklung dahin, dass auch Geräte im eigenen Zuhause smart werden. Darunter zum Beispiel der Kühlschrank. Ein Kühlschrank hat im Schnitt eine lange Lebenserwartung und bringt damit ein Problem mit sich: Einen Smart Fridge in naher Zukunft an den "Mann" zu bringen gestaltet sich durch die lange Lebenserwartung schwierig. 
