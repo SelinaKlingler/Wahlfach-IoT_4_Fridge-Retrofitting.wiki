@@ -1,5 +1,7 @@
-# Willkommen auf dem Wiki unseres IoT Anwendungsprojekts:
- "Fridge Retrofitting" !
+# Willkommen auf dem Wiki unseres  
+# IoT Anwendungsprojekts:
+# "Fridge Retrofitting" !
+
 
 ![](https://github.com/SelinaKlingler/Wahlfach-IoT_4_Fridge-Retrofitting/blob/master/Bilder/HOME_Bild_Projekt.jpg)
 
