@@ -3,7 +3,7 @@
 
 ![](https://github.com/SelinaKlingler/Wahlfach-IoT_4_Fridge-Retrofitting/blob/master/Bilder/HOME_Bild_Projekt.jpg)
 
-Innerhalb unseres Studiums "Services Computing" am HHZ in Böblingen haben wir zwei Tage an einem Hackathon gearbeitet. Der Hackathon wurde innerhalb des Wahlfachs "Internet of Things" durchgeführt, ganz im Sinne von "Build what you use and use what you build". 
+Innerhalb unseres Studiums "Services Computing" am HHZ in Böblingen haben wir zwei Tage an einem Hackathon gearbeitet. Der Hackathon wurde im Rahmen des Wahlfachs "Internet of Things" durchgeführt, ganz im Sinne von "Build what you use and use what you build". 
 
 In einem Zeitalter, in welchem Dinge zu smarten werden, tendiert die Entwicklung und der eigene Wunsch dahin, dass auch Geräte im eigenen Zuhause smart werden. Darunter zum Beispiel der Kühlschrank. Ein Kühlschrank hat im Schnitt eine lange Lebenserwartung und bringt damit ein Problem mit sich: Einen Smart Fridge in naher Zukunft an den "Mann" zu bringen gestaltet sich durch die lange Lebenserwartung schwierig. 
 
